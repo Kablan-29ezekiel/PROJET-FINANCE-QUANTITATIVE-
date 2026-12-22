@@ -1,6 +1,6 @@
 # PROJET-FINANCE-QUANTITATIVE
 
-Projet de révision approfondie et d'application en **Finance Quantitative et Actuariat** (Master 1).
+Projet de révision approfondie et d'application en **Finance Quantitative et Actuariat** (Master 2 A IUA).
 
 ## Auteur
 **KABLAN EZEKIEL**  
